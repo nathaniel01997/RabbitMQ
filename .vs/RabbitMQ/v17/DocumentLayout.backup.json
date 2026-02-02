@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JOHN.TEODORO\\OneDrive - Genie Technologies Inc\\Desktop\\RabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA39E202-F3C9-4AED-AFE6-8263E0F580AA}|RabbitMQConsumer\\RabbitMQConsumer.csproj|c:\\users\\john.teodoro\\onedrive - genie technologies inc\\desktop\\rabbitmq\\rabbitmqconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA39E202-F3C9-4AED-AFE6-8263E0F580AA}|RabbitMQConsumer\\RabbitMQConsumer.csproj|solutionrelative:rabbitmqconsumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C49C58B-6141-4D50-A63E-CB4071A888E6}|RabbitMQ\\RabbitMQ.csproj|c:\\users\\john.teodoro\\onedrive - genie technologies inc\\desktop\\rabbitmq\\rabbitmq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C49C58B-6141-4D50-A63E-CB4071A888E6}|RabbitMQ\\RabbitMQ.csproj|solutionrelative:rabbitmq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JOHN.TEODORO\\OneDrive - Genie Technologies Inc\\Desktop\\RabbitMQ\\RabbitMQConsumer\\Program.cs",
+              "RelativeDocumentMoniker": "RabbitMQConsumer\\Program.cs",
+              "ToolTip": "C:\\Users\\JOHN.TEODORO\\OneDrive - Genie Technologies Inc\\Desktop\\RabbitMQ\\RabbitMQConsumer\\Program.cs",
+              "RelativeToolTip": "RabbitMQConsumer\\Program.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAWwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:36:55.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JOHN.TEODORO\\OneDrive - Genie Technologies Inc\\Desktop\\RabbitMQ\\RabbitMQ\\Program.cs",
+              "RelativeDocumentMoniker": "RabbitMQ\\Program.cs",
+              "ToolTip": "C:\\Users\\JOHN.TEODORO\\OneDrive - Genie Technologies Inc\\Desktop\\RabbitMQ\\RabbitMQ\\Program.cs",
+              "RelativeToolTip": "RabbitMQ\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAjwFsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:20:21.621Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

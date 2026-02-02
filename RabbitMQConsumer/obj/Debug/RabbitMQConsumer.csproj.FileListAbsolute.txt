@@ -1,0 +1,14 @@
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\RabbitMQConsumer.exe.config
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\RabbitMQConsumer.exe
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\RabbitMQConsumer.pdb
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.dll
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\Newtonsoft.Json.dll
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\RabbitMQ.Client.dll
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\Microsoft.Diagnostics.Tracing.EventSource.xml
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\Newtonsoft.Json.xml
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\bin\Debug\RabbitMQ.Client.xml
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\obj\Debug\RabbitMQConsumer.csproj.AssemblyReference.cache
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\obj\Debug\RabbitMQConsumer.csproj.CoreCompileInputs.cache
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\obj\Debug\RabbitMQ.BAD7ACD1.Up2Date
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\obj\Debug\RabbitMQConsumer.exe
+C:\Users\JOHN.TEODORO\OneDrive - Genie Technologies Inc\Desktop\RabbitMQ\RabbitMQConsumer\obj\Debug\RabbitMQConsumer.pdb
